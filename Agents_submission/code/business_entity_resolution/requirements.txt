@@ -1,0 +1,17 @@
+# Amazon ML Challenge 2026 - Business Entity Resolution
+# Python 3.9+. Versions are lower bounds; newer minor releases are fine.
+#
+# All permissively licensed: NumPy/pandas/SciPy/scikit-learn BSD-3, LightGBM MIT,
+# rapidfuzz MIT. No component is a parameterised network, so the
+# "MIT/Apache 2.0, <= 8B parameters" model constraint is satisfied trivially.
+
+numpy>=1.23
+pandas>=1.5
+scipy>=1.9
+scikit-learn>=1.1
+lightgbm>=3.3
+
+# Optional. Adds three edit-distance features (Jaro-Winkler, token-sort, partial ratio).
+# The pipeline degrades gracefully without it, and refuses to run inference with a
+# feature set that disagrees with the one the model was trained on.
+rapidfuzz>=3.0

@@ -1,0 +1,20 @@
+/6ab10eb3b23ba_student_resource
+/6ab10eb3b23ba_student_resource.zip
+/Agents_submission.zip
+/zilB4VXE
+*.zip
+run_one_kaggle_results/
+
+# Generated Kaggle results
+run_one_kaggle_results/
+
+# Large generated output
+Agents_submission/output/candidate_pairs.tsv
+Agents_submission/output/matching_results.tsv
+
+# Logs
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
